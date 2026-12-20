@@ -1,0 +1,12 @@
+name: "library_lamp_post"
+description: "Outdoor street lamp, 3.5 m."
+version: 2
+authors { name: "David Martín Fortea" email: "davidmfortea@gmail.com" }
+legal { copyright: "Copyright 2026 David Martín Fortea" license: "Creative Commons Attribution 4.0 International" }
+tags: "library"
+tags: "outdoor"
+tags: "lamp post"
+tags: "lamp"
+tags: "street light"
+categories { first: "Outdoor" }
+model { file: "model.sdf" file_format { name: "sdformat" version { major: 1 minor: 10 } } }

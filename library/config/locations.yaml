@@ -1,0 +1,28 @@
+# Named poses in the world frame, generated with generate_library.py.
+# The map frame of maps/library.yaml is the same as the Gazebo world frame.
+# Every location has at least 0.35 m of free space around it.
+# x, y in metres; yaw in radians (0 = facing +x, east).
+frame_id: map
+locations:
+  plaza: {x: 0, y: -10.5, yaw: 1.5708, description: "Outside, on the plaza in front of the entrance"}
+  entrance_hall: {x: 0, y: -5.6, yaw: 1.5708, description: "Inside the entrance, past the security gates"}
+  reception: {x: 3, y: -5.2, yaw: -1.5708, description: "In front of the reception desk"}
+  main_corridor: {x: 0.6, y: -0.6, yaw: 1.5708, description: "Central corridor between the stacks and the reading area"}
+  stacks_cross_corridor: {x: -6.4, y: -0.6, yaw: 3.1416, description: "Corridor that crosses the stacks"}
+  reading_area: {x: 5, y: -0.75, yaw: 0, description: "Between the four reading tables"}
+  computer_area: {x: 9.6, y: -1.1, yaw: 0, description: "In front of the computer desks (east wall)"}
+  study_room_1_door: {x: 5.5, y: 4, yaw: 1.5708, description: "Outside the door of study room 1"}
+  study_room_1: {x: 4.65, y: 5.4, yaw: 0, description: "Inside study room 1"}
+  study_room_2_door: {x: 9.5, y: 4, yaw: 1.5708, description: "Outside the door of study room 2"}
+  study_room_2: {x: 11.35, y: 5.4, yaw: 3.1416, description: "Inside study room 2"}
+  lounge: {x: -7, y: 5.1, yaw: 1.5708, description: "Lounge with sofas (north-west)"}
+  aisle_1_south: {x: -10.92, y: -3.5, yaw: 1.5708, description: "Aisle 1, south block of the stacks"}
+  aisle_1_north: {x: -10.92, y: 2.25, yaw: -1.5708, description: "Aisle 1, north block of the stacks"}
+  aisle_2_south: {x: -9.1, y: -3.5, yaw: 1.5708, description: "Aisle 2, south block of the stacks"}
+  aisle_2_north: {x: -9.1, y: 2.25, yaw: -1.5708, description: "Aisle 2, north block of the stacks"}
+  aisle_3_south: {x: -7.3, y: -3.5, yaw: 1.5708, description: "Aisle 3, south block of the stacks"}
+  aisle_3_north: {x: -7.3, y: 2.25, yaw: -1.5708, description: "Aisle 3, north block of the stacks"}
+  aisle_4_south: {x: -5.5, y: -3.5, yaw: 1.5708, description: "Aisle 4, south block of the stacks"}
+  aisle_4_north: {x: -5.5, y: 2.25, yaw: -1.5708, description: "Aisle 4, north block of the stacks"}
+  aisle_5_south: {x: -3.7, y: -3.5, yaw: 1.5708, description: "Aisle 5, south block of the stacks"}
+  aisle_5_north: {x: -3.7, y: 2.25, yaw: -1.5708, description: "Aisle 5, north block of the stacks"}

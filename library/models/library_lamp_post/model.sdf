@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<!-- Copyright 2026 David Martín Fortea (GitHub: Davilood).
+     Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+     You may share and adapt it for any purpose if you give appropriate credit. -->
+<sdf version="1.10">
+  <model name="library_lamp_post">
+    <static>true</static>
+    <link name="link">
+      <visual name='visual'><geometry><mesh><uri>meshes/visual.glb</uri></mesh></geometry></visual>
+      <collision name='p1_c'><pose>0 0 0.1 0 0 0</pose><geometry><cylinder><radius>0.12</radius><length>0.2</length></cylinder></geometry></collision>
+      <collision name='p2_c'><pose>0 0 1.75 0 0 0</pose><geometry><cylinder><radius>0.05</radius><length>3.5</length></cylinder></geometry></collision>
+      <collision name='p3_c'><pose>0 0 3.55 0 0 0</pose><geometry><box><size>0.36 0.36 0.12</size></box></geometry></collision>
+    </link>
+    <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>15</label></plugin>
+  </model>
+</sdf>

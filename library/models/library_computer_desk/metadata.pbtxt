@@ -1,0 +1,14 @@
+name: "library_computer_desk"
+description: "Computer desk with monitor and keyboard. The user sits on the +y side."
+version: 2
+authors { name: "David Martín Fortea" email: "davidmfortea@gmail.com" }
+legal { copyright: "Copyright 2026 David Martín Fortea" license: "Creative Commons Attribution 4.0 International" }
+tags: "library"
+tags: "indoor"
+tags: "computer desk"
+tags: "desk"
+tags: "computer"
+tags: "monitor"
+tags: "office"
+categories { first: "Office" }
+model { file: "model.sdf" file_format { name: "sdformat" version { major: 1 minor: 10 } } }

@@ -1,0 +1,13 @@
+# pixi environment (5 GB, rebuilt with "pixi install")
+.pixi/
+# local backups and editor settings
+backups/
+.vscode/
+# colcon / Python build output
+build/
+install/
+log/
+__pycache__/
+*.pyc
+# screenshots for posts (the README ones are in library/screenshots)
+capturas/

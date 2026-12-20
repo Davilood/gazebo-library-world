@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!-- Copyright 2026 David Martín Fortea (GitHub: Davilood).
+     Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+     You may share and adapt it for any purpose if you give appropriate credit. -->
+<sdf version="1.10">
+  <model name="library_book_cart">
+    <static>false</static>
+    <link name="link">
+      <inertial><pose>0 0 0.4024 0 0 0</pose><mass>28</mass><inertia><ixx>2.35078</ixx><ixy>0</ixy><ixz>0</ixz><iyy>5.04827</iyy><iyz>0</iyz><izz>3.67889</izz></inertia></inertial>
+      <visual name='visual'><geometry><mesh><uri>meshes/visual.glb</uri></mesh></geometry></visual>
+      <collision name='p1_c'><pose>0 0 0.1 0 0 0</pose><geometry><box><size>0.9 0.45 0.02</size></box></geometry></collision>
+      <collision name='p2_c'><pose>0 0 0.35 0 0 0</pose><geometry><box><size>0.9 0.45 0.02</size></box></geometry></collision>
+      <collision name='p3_c'><pose>0 0 0.75 0 0 0</pose><geometry><box><size>0.9 0.45 0.02</size></box></geometry></collision>
+      <collision name='p4_c'><pose>-0.44 0 0.45 0 0 0</pose><geometry><box><size>0.02 0.45 0.75</size></box></geometry></collision>
+      <collision name='p5_c'><pose>-0.38 -0.18 0.04 0 0 0</pose><geometry><cylinder><radius>0.04</radius><length>0.08</length></cylinder></geometry></collision>
+      <collision name='p6_c'><pose>-0.38 0.18 0.04 0 0 0</pose><geometry><cylinder><radius>0.04</radius><length>0.08</length></cylinder></geometry></collision>
+      <collision name='p7_c'><pose>0.44 0 0.45 0 0 0</pose><geometry><box><size>0.02 0.45 0.75</size></box></geometry></collision>
+      <collision name='p8_c'><pose>0.38 -0.18 0.04 0 0 0</pose><geometry><cylinder><radius>0.04</radius><length>0.08</length></cylinder></geometry></collision>
+      <collision name='p9_c'><pose>0.38 0.18 0.04 0 0 0</pose><geometry><cylinder><radius>0.04</radius><length>0.08</length></cylinder></geometry></collision>
+    </link>
+    <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>11</label></plugin>
+  </model>
+</sdf>

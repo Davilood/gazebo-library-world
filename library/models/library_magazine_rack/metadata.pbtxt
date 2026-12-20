@@ -1,0 +1,12 @@
+name: "library_magazine_rack"
+description: "Wooden magazine rack with magazines."
+version: 2
+authors { name: "David Martín Fortea" email: "davidmfortea@gmail.com" }
+legal { copyright: "Copyright 2026 David Martín Fortea" license: "Creative Commons Attribution 4.0 International" }
+tags: "library"
+tags: "indoor"
+tags: "magazine rack"
+tags: "rack"
+tags: "magazines"
+categories { first: "Furniture" }
+model { file: "model.sdf" file_format { name: "sdformat" version { major: 1 minor: 10 } } }

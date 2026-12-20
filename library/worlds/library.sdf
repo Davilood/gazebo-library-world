@@ -1,0 +1,878 @@
+<?xml version="1.0" ?>
+<!-- Copyright 2026 David Martín Fortea (GitHub: Davilood).
+     Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+     You may share and adapt it for any purpose if you give appropriate credit. -->
+<!-- Library world generated with generate_library.py for Gazebo Jetty.
+     The models/ folder must be on GZ_SIM_RESOURCE_PATH. -->
+<sdf version="1.10">
+  <world name="library">
+    <physics name="2ms" type="ignored">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+
+    <scene>
+      <ambient>0.45 0.44 0.42 1</ambient>
+      <background>0.75 0.82 0.9 1</background>
+      <shadows>true</shadows>
+      <grid>false</grid>
+    </scene>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.55 0.53 0.5 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+      <direction>-0.4 0.3 -0.9</direction>
+    </light>
+    <light type="point" name="ceiling_light_1">
+      <cast_shadows>false</cast_shadows>
+      <pose>-8.0 -4.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_2">
+      <cast_shadows>false</cast_shadows>
+      <pose>-8.0 0.0 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_3">
+      <cast_shadows>false</cast_shadows>
+      <pose>-8.0 5.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_4">
+      <cast_shadows>false</cast_shadows>
+      <pose>-3.0 -4.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_5">
+      <cast_shadows>false</cast_shadows>
+      <pose>-3.0 0.0 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_6">
+      <cast_shadows>false</cast_shadows>
+      <pose>-3.0 5.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_7">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.5 -4.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_8">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.5 0.0 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_9">
+      <cast_shadows>false</cast_shadows>
+      <pose>2.5 5.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_10">
+      <cast_shadows>false</cast_shadows>
+      <pose>8.0 -4.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_11">
+      <cast_shadows>false</cast_shadows>
+      <pose>8.0 0.0 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+    <light type="point" name="ceiling_light_12">
+      <cast_shadows>false</cast_shadows>
+      <pose>8.0 5.5 2.8 0 0 0</pose>
+      <diffuse>0.32 0.30 0.27 1</diffuse>
+      <specular>0.05 0.05 0.05 1</specular>
+      <attenuation><range>9</range><constant>0.6</constant><linear>0.08</linear><quadratic>0.01</quadratic></attenuation>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <surface><friction><ode><mu>0.9</mu><mu2>0.9</mu2></ode></friction></surface>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <material><ambient>0.36 0.5 0.27 1</ambient><diffuse>0.36 0.5 0.27 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><roughness>0.95</roughness><metalness>0.0</metalness></metal></pbr></material>
+          <cast_shadows>false</cast_shadows>
+        </visual>
+      </link>
+    </model>
+
+    <include>
+      <uri>model://library_building</uri>
+      <name>building</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_0_m0</name>
+      <pose>-10 -5.3 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_0_m1</name>
+      <pose>-10 -4.4 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_south_0_m2</name>
+      <pose>-10 -3.5 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_0_m3</name>
+      <pose>-10 -2.6 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_0_m4</name>
+      <pose>-10 -1.7 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_0_m0</name>
+      <pose>-10 0.45 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_0_m1</name>
+      <pose>-10 1.35 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_0_m2</name>
+      <pose>-10 2.25 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_0_m3</name>
+      <pose>-10 3.15 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_0_m4</name>
+      <pose>-10 4.05 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_1_m0</name>
+      <pose>-8.2 -5.3 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_south_1_m1</name>
+      <pose>-8.2 -4.4 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_1_m2</name>
+      <pose>-8.2 -3.5 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_south_1_m3</name>
+      <pose>-8.2 -2.6 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_1_m4</name>
+      <pose>-8.2 -1.7 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_north_1_m0</name>
+      <pose>-8.2 0.45 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_north_1_m1</name>
+      <pose>-8.2 1.35 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_1_m2</name>
+      <pose>-8.2 2.25 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_1_m3</name>
+      <pose>-8.2 3.15 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_1_m4</name>
+      <pose>-8.2 4.05 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_2_m0</name>
+      <pose>-6.4 -5.3 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_2_m1</name>
+      <pose>-6.4 -4.4 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_south_2_m2</name>
+      <pose>-6.4 -3.5 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_2_m3</name>
+      <pose>-6.4 -2.6 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_south_2_m4</name>
+      <pose>-6.4 -1.7 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_2_m0</name>
+      <pose>-6.4 0.45 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_north_2_m1</name>
+      <pose>-6.4 1.35 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_2_m2</name>
+      <pose>-6.4 2.25 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_2_m3</name>
+      <pose>-6.4 3.15 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_2_m4</name>
+      <pose>-6.4 4.05 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_3_m0</name>
+      <pose>-4.6 -5.3 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_south_3_m1</name>
+      <pose>-4.6 -4.4 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_3_m2</name>
+      <pose>-4.6 -3.5 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_3_m3</name>
+      <pose>-4.6 -2.6 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_3_m4</name>
+      <pose>-4.6 -1.7 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_3_m0</name>
+      <pose>-4.6 0.45 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_3_m1</name>
+      <pose>-4.6 1.35 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_north_3_m2</name>
+      <pose>-4.6 2.25 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_3_m3</name>
+      <pose>-4.6 3.15 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_3_m4</name>
+      <pose>-4.6 4.05 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_4_m0</name>
+      <pose>-2.8 -5.3 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_4_m1</name>
+      <pose>-2.8 -4.4 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_south_4_m2</name>
+      <pose>-2.8 -3.5 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_south_4_m3</name>
+      <pose>-2.8 -2.6 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_south_4_m4</name>
+      <pose>-2.8 -1.7 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_north_4_m0</name>
+      <pose>-2.8 0.45 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_a</uri>
+      <name>row_north_4_m1</name>
+      <pose>-2.8 1.35 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_4_m2</name>
+      <pose>-2.8 2.25 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_b</uri>
+      <name>row_north_4_m3</name>
+      <pose>-2.8 3.15 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_double_c</uri>
+      <name>row_north_4_m4</name>
+      <pose>-2.8 4.05 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_c</uri>
+      <name>west_wall_1_m0</name>
+      <pose>-11.72 -1.7 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_c</uri>
+      <name>west_wall_1_m1</name>
+      <pose>-11.72 -2.6 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_a</uri>
+      <name>west_wall_1_m2</name>
+      <pose>-11.72 -3.5 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_c</uri>
+      <name>west_wall_1_m3</name>
+      <pose>-11.72 -4.4 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_b</uri>
+      <name>west_wall_1_m4</name>
+      <pose>-11.72 -5.3 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_b</uri>
+      <name>west_wall_2_m0</name>
+      <pose>-11.72 4.05 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_a</uri>
+      <name>west_wall_2_m1</name>
+      <pose>-11.72 3.15 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_c</uri>
+      <name>west_wall_2_m2</name>
+      <pose>-11.72 2.25 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_b</uri>
+      <name>west_wall_2_m3</name>
+      <pose>-11.72 1.35 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_c</uri>
+      <name>west_wall_2_m4</name>
+      <pose>-11.72 0.45 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_a</uri>
+      <name>south_wall_m0</name>
+      <pose>-9.25 -7.72 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_a</uri>
+      <name>south_wall_m1</name>
+      <pose>-8.35 -7.72 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_c</uri>
+      <name>south_wall_m2</name>
+      <pose>-7.45 -7.72 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_a</uri>
+      <name>south_wall_m3</name>
+      <pose>-6.55 -7.72 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_a</uri>
+      <name>south_wall_m4</name>
+      <pose>-5.65 -7.72 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_wall_a</uri>
+      <name>south_wall_m5</name>
+      <pose>-4.75 -7.72 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_low_b</uri>
+      <name>study_room_1_m0</name>
+      <pose>6.9 7.72 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_low_a</uri>
+      <name>study_room_1_m1</name>
+      <pose>6 7.72 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_low_a</uri>
+      <name>study_room_1_m2</name>
+      <pose>5.1 7.72 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_low_b</uri>
+      <name>study_room_2_m0</name>
+      <pose>10.9 7.72 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_low_b</uri>
+      <name>study_room_2_m1</name>
+      <pose>10 7.72 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_bookcase_low_a</uri>
+      <name>study_room_2_m2</name>
+      <pose>9.1 7.72 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_security_gate</uri>
+      <name>gate_left</name>
+      <pose>-0.7 -7.1 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_security_gate</uri>
+      <name>gate_right</name>
+      <pose>0.7 -7.1 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_reception_desk</uri>
+      <name>reception_desk</name>
+      <pose>3.4 -6.4 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_office_chair</uri>
+      <name>reception_chair</name>
+      <pose>3.6 -7.2 0 0 0 -0.1588</pose>
+    </include>
+    <include>
+      <uri>model://library_reading_table</uri>
+      <name>reading_table_0</name>
+      <pose>3.4 -2.6 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_blue</uri>
+      <name>chair_t0_0_s</name>
+      <pose>2.8203 -3.3798 0 0 0 0.2111</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_blue</uri>
+      <name>chair_t0_0_n</name>
+      <pose>2.8092 -1.92 0 0 0 3.0354</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_blue</uri>
+      <name>chair_t0_1_s</name>
+      <pose>3.4321 -3.3526 0 0 0 -0.1581</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_blue</uri>
+      <name>chair_t0_2_s</name>
+      <pose>3.933 -3.3007 0 0 0 0.0894</pose>
+    </include>
+    <include>
+      <uri>model://library_reading_table</uri>
+      <name>reading_table_1</name>
+      <pose>6.6 -2.6 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_red</uri>
+      <name>chair_t1_1_s</name>
+      <pose>6.6338 -3.28 0 0 0 0.0917</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_red</uri>
+      <name>chair_t1_1_n</name>
+      <pose>6.5715 -1.92 0 0 0 3.0093</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_red</uri>
+      <name>chair_t1_2_s</name>
+      <pose>7.1275 -3.28 0 0 0 -0.0403</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_red</uri>
+      <name>chair_t1_2_n</name>
+      <pose>7.1982 -1.92 0 0 0 3.2417</pose>
+    </include>
+    <include>
+      <uri>model://library_reading_table</uri>
+      <name>reading_table_2</name>
+      <pose>3.4 1.1 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_green</uri>
+      <name>chair_t2_0_s</name>
+      <pose>2.8335 0.3854 0 0 0 0.0435</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_green</uri>
+      <name>chair_t2_0_n</name>
+      <pose>2.8372 1.8613 0 0 0 3.2443</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_green</uri>
+      <name>chair_t2_1_s</name>
+      <pose>3.4283 0.42 0 0 0 -0.2189</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_green</uri>
+      <name>chair_t2_1_n</name>
+      <pose>3.4437 2.0251 0 0 0 3.2087</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_green</uri>
+      <name>chair_t2_2_s</name>
+      <pose>3.983 0.3827 0 0 0 -0.1557</pose>
+    </include>
+    <include>
+      <uri>model://library_reading_table</uri>
+      <name>reading_table_3</name>
+      <pose>6.6 1.1 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_t3_0_n</name>
+      <pose>6.0971 1.9617 0 0 0 2.9889</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_t3_1_s</name>
+      <pose>6.5561 0.42 0 0 0 0.1136</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_t3_1_n</name>
+      <pose>6.6336 1.78 0 0 0 3.2019</pose>
+    </include>
+    <include>
+      <uri>model://library_computer_desk_signed</uri>
+      <name>computer_desk_0</name>
+      <pose>11.54 -4.6 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_office_chair</uri>
+      <name>computer_chair_0</name>
+      <pose>10.7147 -4.6192 0 0 0 -2.0098</pose>
+    </include>
+    <include>
+      <uri>model://library_computer_desk</uri>
+      <name>computer_desk_1</name>
+      <pose>11.54 -3.2 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_office_chair</uri>
+      <name>computer_chair_1</name>
+      <pose>10.6732 -3.1711 0 0 0 -1.3715</pose>
+    </include>
+    <include>
+      <uri>model://library_computer_desk</uri>
+      <name>computer_desk_2</name>
+      <pose>11.54 -1.8 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_office_chair</uri>
+      <name>computer_chair_2</name>
+      <pose>10.6922 -1.872 0 0 0 -1.1664</pose>
+    </include>
+    <include>
+      <uri>model://library_computer_desk</uri>
+      <name>computer_desk_3</name>
+      <pose>11.54 -0.4 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_office_chair</uri>
+      <name>computer_chair_3</name>
+      <pose>10.6724 -0.2793 0 0 0 -1.501</pose>
+    </include>
+    <include>
+      <uri>model://library_computer_desk</uri>
+      <name>computer_desk_4</name>
+      <pose>11.54 1 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_office_chair</uri>
+      <name>computer_chair_4</name>
+      <pose>10.6156 0.911 0 0 0 -1.3034</pose>
+    </include>
+    <include>
+      <uri>model://library_computer_desk</uri>
+      <name>computer_desk_5</name>
+      <pose>11.54 2.4 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_office_chair</uri>
+      <name>computer_chair_5</name>
+      <pose>10.5928 2.2975 0 0 0 -1.9088</pose>
+    </include>
+    <include>
+      <uri>model://library_study_table</uri>
+      <name>study_table_0</name>
+      <pose>6 6.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_room0_0_s</name>
+      <pose>5.6 5.45 0 0 0 -0.2297</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_room0_1_s</name>
+      <pose>6.4 5.45 0 0 0 0.0994</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_room0_1_n</name>
+      <pose>6.4 6.95 0 0 0 3.3817</pose>
+    </include>
+    <include>
+      <uri>model://library_whiteboard</uri>
+      <name>whiteboard_room_0</name>
+      <pose>7.88 6.2 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_study_table</uri>
+      <name>study_table_1</name>
+      <pose>10 6.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_room1_0_s</name>
+      <pose>9.6 5.45 0 0 0 0.2505</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_room1_1_s</name>
+      <pose>10.4 5.45 0 0 0 -0.0668</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_room1_0_n</name>
+      <pose>9.6 6.95 0 0 0 2.9336</pose>
+    </include>
+    <include>
+      <uri>model://library_chair_grey</uri>
+      <name>chair_room1_1_n</name>
+      <pose>10.4 6.95 0 0 0 3.1164</pose>
+    </include>
+    <include>
+      <uri>model://library_whiteboard</uri>
+      <name>whiteboard_room_1</name>
+      <pose>8.12 6.2 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_sofa_green</uri>
+      <name>sofa_1</name>
+      <pose>-8.5 7.25 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_sofa_red</uri>
+      <name>sofa_2</name>
+      <pose>-5.3 7.25 0 0 0 3.1416</pose>
+    </include>
+    <include>
+      <uri>model://library_sofa_small_blue</uri>
+      <name>sofa_3</name>
+      <pose>-10.6 5.9 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_coffee_table</uri>
+      <name>coffee_table_1</name>
+      <pose>-8.5 6.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_coffee_table</uri>
+      <name>coffee_table_2</name>
+      <pose>-5.3 6.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_magazine_rack</uri>
+      <name>magazine_rack</name>
+      <pose>-2 7.55 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_small_2</uri>
+      <name>plant_0</name>
+      <pose>11.4 -7.4 0 0 0 5.9496</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_small_2</uri>
+      <name>plant_1</name>
+      <pose>-0.6 5.5 0 0 0 0.8315</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_large_1</uri>
+      <name>plant_2</name>
+      <pose>8.4 -5.2 0 0 0 2.438</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_small_1</uri>
+      <name>plant_3</name>
+      <pose>1.5 7.4 0 0 0 5.2081</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_large_1</uri>
+      <name>plant_4</name>
+      <pose>3.4 4 0 0 0 0.0096</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_large_2</uri>
+      <name>plant_5</name>
+      <pose>1.5 -4.6 0 0 0 4.3893</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_large_2</uri>
+      <name>plant_6</name>
+      <pose>-11.4 -6.6 0 0 0 1.5043</pose>
+    </include>
+    <include>
+      <uri>model://library_plant_small_1</uri>
+      <name>plant_7</name>
+      <pose>11.4 4 0 0 0 2.3791</pose>
+    </include>
+    <include>
+      <uri>model://library_trash_bin</uri>
+      <name>trash_bin_0</name>
+      <pose>-0.6 -1.4 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_trash_bin</uri>
+      <name>trash_bin_1</name>
+      <pose>8.6 3.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_trash_bin</uri>
+      <name>trash_bin_2</name>
+      <pose>1.4 -5.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_book_cart</uri>
+      <name>book_cart_0</name>
+      <pose>-5.5 -0.6 0 0 0 -0.2006</pose>
+    </include>
+    <include>
+      <uri>model://library_book_cart</uri>
+      <name>book_cart_1</name>
+      <pose>-9.1 -0.6 0 0 0 -0.2617</pose>
+    </include>
+    <include>
+      <uri>model://library_tree_1</uri>
+      <name>tree_0</name>
+      <pose>-5.5 -12.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_tree_2</uri>
+      <name>tree_1</name>
+      <pose>5.5 -12.2 0 0 0 1.3</pose>
+    </include>
+    <include>
+      <uri>model://library_tree_1</uri>
+      <name>tree_2</name>
+      <pose>-9.5 -10 0 0 0 2.6</pose>
+    </include>
+    <include>
+      <uri>model://library_tree_2</uri>
+      <name>tree_3</name>
+      <pose>9.5 -10 0 0 0 3.9</pose>
+    </include>
+    <include>
+      <uri>model://library_bench</uri>
+      <name>bench_0</name>
+      <pose>-2.4 -11 0 0 0 -1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_bench</uri>
+      <name>bench_1</name>
+      <pose>2.4 -11 0 0 0 1.5708</pose>
+    </include>
+    <include>
+      <uri>model://library_lamp_post</uri>
+      <name>lamp_post_0</name>
+      <pose>-1.6 -13.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_lamp_post</uri>
+      <name>lamp_post_1</name>
+      <pose>1.6 -13.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://library_bike_rack</uri>
+      <name>bike_rack</name>
+      <pose>4.8 -9 0 0 0 0</pose>
+    </include>
+
+  </world>
+</sdf>

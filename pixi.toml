@@ -1,0 +1,57 @@
+[workspace]
+name = "gazebo-worlds"
+description = "ROS 2 Lyrical + Gazebo Jetty (RoboStack) para los mundos de GazeboWorlds, sin tocar el sistema"
+channels = ["robostack-lyrical", "conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+# ROS 2 Lyrical (escritorio: rclpy, rviz2, ros2 cli...)
+ros-lyrical-desktop = "*"
+# Puente ROS <-> Gazebo. Trae Gazebo Jetty (gz-sim 10) como paquetes *-vendor
+ros-lyrical-ros-gz = "*"
+# Mapa de Nav2, SLAM y teleoperación para el robot de demo
+ros-lyrical-nav2-map-server = "*"
+ros-lyrical-nav2-lifecycle-manager = "*"
+ros-lyrical-slam-toolbox = "*"
+ros-lyrical-teleop-twist-keyboard = "*"
+# RoboStack Lyrical está compilado contra abseil 2605; sin esto pixi instala la 2608 y
+# ros_gz_bridge no arranca (falta libabsl_hash.so.2605.0.0)
+libabseil = "20260526.*"
+# Para generate_library.py
+python = "*"
+pillow = "*"
+# Para compilar library/ como paquete ROS 2 (pixi run build)
+colcon-common-extensions = "*"
+cmake = "*"
+
+[activation.env]
+# Los modelos de todos los mundos (de momento, library)
+GZ_SIM_RESOURCE_PATH = "$PIXI_PROJECT_ROOT/library/models"
+
+[tasks]
+# Abrir solo el mundo (servidor + GUI de Gazebo)
+library = { cmd = "gz sim -r worlds/library.sdf", cwd = "library" }
+library-people = { cmd = "gz sim -r worlds/library_people.sdf", cwd = "library" }
+# Lo mismo con la gráfica NVIDIA del portátil (si la vista 3D sale negra o lenta)
+library-nvidia = { cmd = "__NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia gz sim -r worlds/library.sdf", cwd = "library" }
+# Comprobación sin ventana: carga el mundo, simula 1000 pasos y sale
+check-library = { cmd = "gz sim -s -r -v 3 --iterations 1000 worlds/library.sdf", cwd = "library" }
+
+# Demo con ROS 2: mundo + robot (lidar, RGB-D, segmentación, IMU) + mapa + RViz.
+# Se le pueden pasar argumentos: pixi run demo spawn:=aisle_3_north
+demo = { cmd = "ros2 launch library/launch/library.launch.py" }
+demo-people = { cmd = "ros2 launch library/launch/library.launch.py world:=library_people" }
+# El robot construye el mapa con slam_toolbox
+slam = { cmd = "ros2 launch library/launch/library.launch.py slam:=true" }
+# Mover el robot con el teclado (en otra terminal, con la demo en marcha)
+teleop = { cmd = "ros2 run teleop_twist_keyboard teleop_twist_keyboard" }
+
+# Regenerar modelos, mundos y mapa desde generate_library.py
+generate = { cmd = "python3 generate_library.py -o .", cwd = "library" }
+# Mallas glTF y miniaturas de los modelos con Blender (ruta en BLENDER o blender en el PATH);
+# después hay que volver a ejecutar "pixi run generate"
+assets = { cmd = "bash -c 'exec \"${BLENDER:-blender}\" -b --python assets_src/build_assets.py -- \"$@\"' assets", cwd = "library" }
+# Subir los modelos a Gazebo Fuel (necesita FUEL_TOKEN): pixi run upload-fuel --dry-run
+upload-fuel = { cmd = "tools/upload_fuel.sh", cwd = "library" }
+# Compilar e instalar library/ como paquete ROS 2 (gz_library_world) en build/ e install/
+build = { cmd = "colcon build --base-paths library" }

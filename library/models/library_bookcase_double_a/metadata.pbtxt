@@ -1,0 +1,12 @@
+name: "library_bookcase_double_a"
+description: "Double-sided library bookcase module (0.9 m x 0.6 m x 2.1 m) filled with books."
+version: 2
+authors { name: "David Martín Fortea" email: "davidmfortea@gmail.com" }
+legal { copyright: "Copyright 2026 David Martín Fortea" license: "Creative Commons Attribution 4.0 International" }
+tags: "library"
+tags: "indoor"
+tags: "bookcase"
+tags: "shelf"
+tags: "books"
+categories { first: "Furniture" }
+model { file: "model.sdf" file_format { name: "sdformat" version { major: 1 minor: 10 } } }

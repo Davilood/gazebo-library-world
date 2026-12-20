@@ -1,0 +1,12 @@
+name: "library_bench"
+description: "Outdoor wooden bench, 1.6 m. Front faces +y."
+version: 2
+authors { name: "David Martín Fortea" email: "davidmfortea@gmail.com" }
+legal { copyright: "Copyright 2026 David Martín Fortea" license: "Creative Commons Attribution 4.0 International" }
+tags: "library"
+tags: "outdoor"
+tags: "bench"
+tags: "seat"
+tags: "park"
+categories { first: "Outdoor" }
+model { file: "model.sdf" file_format { name: "sdformat" version { major: 1 minor: 10 } } }

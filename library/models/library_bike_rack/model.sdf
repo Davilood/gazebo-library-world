@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<!-- Copyright 2026 David Martín Fortea (GitHub: Davilood).
+     Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+     You may share and adapt it for any purpose if you give appropriate credit. -->
+<sdf version="1.10">
+  <model name="library_bike_rack">
+    <static>true</static>
+    <link name="link">
+      <visual name='visual'><geometry><mesh><uri>meshes/visual.glb</uri></mesh></geometry></visual>
+      <collision name='p1_c'><pose>-0.9 -0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p2_c'><pose>-0.9 0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p3_c'><pose>-0.9 0 0.8 0 0 0</pose><geometry><box><size>0.04 0.64 0.04</size></box></geometry></collision>
+      <collision name='p4_c'><pose>-0.3 -0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p5_c'><pose>-0.3 0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p6_c'><pose>-0.3 0 0.8 0 0 0</pose><geometry><box><size>0.04 0.64 0.04</size></box></geometry></collision>
+      <collision name='p7_c'><pose>0.3 -0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p8_c'><pose>0.3 0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p9_c'><pose>0.3 0 0.8 0 0 0</pose><geometry><box><size>0.04 0.64 0.04</size></box></geometry></collision>
+      <collision name='p10_c'><pose>0.9 -0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p11_c'><pose>0.9 0.3 0.4 0 0 0</pose><geometry><box><size>0.04 0.04 0.8</size></box></geometry></collision>
+      <collision name='p12_c'><pose>0.9 0 0.8 0 0 0</pose><geometry><box><size>0.04 0.64 0.04</size></box></geometry></collision>
+    </link>
+    <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>16</label></plugin>
+  </model>
+</sdf>

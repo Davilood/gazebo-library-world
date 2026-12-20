@@ -1,0 +1,22 @@
+# Semantic label ids set with the gz Label system on every model and person.
+# Segmentation cameras publish them in labels_map. 0 = background (ground, sky).
+labels:
+  1: building
+  2: bookcase
+  3: table
+  4: chair
+  5: sofa
+  6: plant
+  7: computer_desk
+  8: reception_desk
+  9: security_gate
+  10: trash_bin
+  11: book_cart
+  12: magazine_rack
+  13: whiteboard
+  14: bench
+  15: lamp_post
+  16: bike_rack
+  17: tree
+  20: person
+  30: robot

@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!-- Copyright 2026 David Martín Fortea (GitHub: Davilood).
+     Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+     You may share and adapt it for any purpose if you give appropriate credit. -->
+<sdf version="1.10">
+  <model name="library_chair_blue">
+    <static>false</static>
+    <link name="link">
+      <inertial><pose>0 -0.0748 0.5261 0 0 0</pose><mass>5</mass><inertia><ixx>0.274077</ixx><ixy>0</ixy><ixz>0</ixz><iyy>0.254491</iyy><iyz>0.0687749</iyz><izz>0.198231</izz></inertia></inertial>
+      <visual name='visual'><geometry><mesh><uri>meshes/visual.glb</uri></mesh></geometry></visual>
+      <collision name='p1_c'><pose>0 0 0.46 0 0 0</pose><geometry><box><size>0.44 0.44 0.05</size></box></geometry></collision>
+      <collision name='p2_c'><pose>0 -0.2 0.71 0 0 0</pose><geometry><box><size>0.42 0.04 0.42</size></box></geometry></collision>
+      <collision name='p3_c'><pose>-0.19 -0.19 0.2175 0 0 0</pose><geometry><box><size>0.035 0.035 0.435</size></box></geometry></collision>
+      <collision name='p4_c'><pose>-0.19 0.19 0.2175 0 0 0</pose><geometry><box><size>0.035 0.035 0.435</size></box></geometry></collision>
+      <collision name='p5_c'><pose>0.19 -0.19 0.2175 0 0 0</pose><geometry><box><size>0.035 0.035 0.435</size></box></geometry></collision>
+      <collision name='p6_c'><pose>0.19 0.19 0.2175 0 0 0</pose><geometry><box><size>0.035 0.035 0.435</size></box></geometry></collision>
+    </link>
+    <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label"><label>4</label></plugin>
+  </model>
+</sdf>
