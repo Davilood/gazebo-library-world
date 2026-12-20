@@ -1,6 +1,6 @@
 # Library world for Gazebo
 
-A procedurally generated public library for **Gazebo Jetty** (gz-sim 10) and **ROS 2 Lyrical**, built for
+A public library world for **Gazebo Jetty** (gz-sim 10) and **ROS 2 Lyrical**, built from code for
 robotics work: navigation, SLAM, perception and human-aware navigation.
 
 ![Overview](screenshots/overview.jpg)
@@ -11,7 +11,7 @@ robotics work: navigation, SLAM, perception and human-aware navigation.
 
 What you get:
 
-- **38 reusable models** with textured glTF meshes (PBR materials), simple collision shapes, real masses for
+- **37 reusable models** with textured glTF meshes (PBR materials), simple collision shapes, real masses for
   movable furniture, Gazebo Fuel metadata and thumbnails. Free to use under CC BY 4.0.
 - **Two worlds**: `library.sdf`, and `library_people.sdf` with 7 animated people walking and talking.
 - A **2D occupancy map** for Nav2 that matches the world geometry.
@@ -175,17 +175,16 @@ pixi run generate          # or: python3 generate_library.py -o .
 
 `maps/library.pgm` and `maps/library.yaml` have a resolution of 0.05 m/pixel, and their origin matches the world
 frame. Any part that crosses the height band is drawn as occupied, so tables show up as their four legs.
-Movable furniture is in the map at its start pose, so if you rebuild the map, it always matches the world.
+Movable furniture is drawn at its start pose.
 
 ## License
 
-The library is free. Nobody pays to use it, the author earns nothing from it, and you may use it in any project,
-including commercial robots, as long as you give credit.
+The library is free. You may use it in any project, including commercial robots, as long as you give credit.
 
 | What | License | File |
 |---|---|---|
 | Content: models, meshes, textures, thumbnails, worlds, maps, configuration | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | `LICENSE-CC-BY-4.0` |
-| Code: `generate_library.py`, `assets_src/`, `launch/`, `tools/` | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | `LICENSE` |
+| Code: `generate_library.py`, `assets_src/`, `launch/` | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | `LICENSE` |
 
 Copyright 2026 David Martín Fortea ([GitHub: Davilood](https://github.com/Davilood)).
 

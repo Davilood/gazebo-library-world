@@ -8,7 +8,7 @@ perception.
 | ![Stacks](library/screenshots/aisle.jpg) | ![Reading area with people](library/screenshots/reading_area.jpg) |
 |---|---|
 
-- 38 textured models: bookcases with about 12,000 books, tables, chairs, sofas, plants, and a plaza with trees.
+- 37 textured models: bookcases with about 12,000 books, tables, chairs, sofas, plants, and a plaza with trees.
 - A world with animated people walking and talking.
 - A matching occupancy map for Nav2, named locations and semantic labels for segmentation cameras.
 - A small demo robot (lidar, RGB-D camera, segmentation camera, IMU) to try it right away.

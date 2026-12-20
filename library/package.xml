@@ -4,13 +4,17 @@
   <name>gz_library_world</name>
   <version>2.0.0</version>
   <description>
-    Procedurally generated public library for Gazebo Jetty: 37 reusable models, a Nav2 occupancy map,
+    Public library world for Gazebo Jetty: 37 reusable textured models, a Nav2 occupancy map,
     named locations, semantic labels, a variant with animated people and a demo robot
     (2D lidar, RGB-D camera, semantic segmentation camera, IMU) bridged to ROS 2.
   </description>
   <maintainer email="davidmfortea@gmail.com">David Martín Fortea</maintainer>
   <license file="LICENSE">Apache-2.0</license>          <!-- code: generator, scripts, launch -->
   <license file="LICENSE-CC-BY-4.0">CC-BY-4.0</license>  <!-- content: models, meshes, worlds, maps -->
+
+  <url type="website">https://github.com/Davilood/gazebo-library-world</url>
+  <url type="repository">https://github.com/Davilood/gazebo-library-world</url>
+  <url type="bugtracker">https://github.com/Davilood/gazebo-library-world/issues</url>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
