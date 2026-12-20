@@ -15,7 +15,14 @@ perception.
 
 ## Quick start
 
-You need [pixi](https://pixi.sh). It installs ROS 2 Lyrical and Gazebo Jetty for this folder only.
+You need [pixi](https://pixi.prefix.dev), which installs ROS 2 Lyrical and Gazebo Jetty for this folder only.
+If you don't have it yet, install it and open a new terminal:
+
+```bash
+curl -fsSL https://pixi.prefix.dev/install.sh | sh
+```
+
+Then:
 
 ```bash
 git clone https://github.com/Davilood/gazebo-library-world.git
