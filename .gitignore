@@ -11,3 +11,4 @@ __pycache__/
 *.pyc
 # screenshots for posts (the README ones are in library/screenshots)
 capturas/
+PUBLICAR.md

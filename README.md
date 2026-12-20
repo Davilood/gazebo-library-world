@@ -26,7 +26,7 @@ pixi run demo             # Gazebo + demo robot + map + RViz
 pixi run teleop           # drive the robot with the keyboard (second terminal)
 ```
 
-Everything else (the ROS 2 package, the models, the map, publishing on Gazebo Fuel) is in
+Everything else (the ROS 2 package, the models, the map) is in
 [library/README.md](library/README.md).
 
 ## License

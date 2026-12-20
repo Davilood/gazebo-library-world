@@ -170,33 +170,12 @@ pixi run generate          # or: python3 generate_library.py -o .
 | `-o`, `--out` | `library` | Output folder |
 | `--step` | 0.002 | Physics step size (s). The world runs in real time with DART at 2 ms |
 | `--band-min`, `--band-max` | 0.02, 0.40 | Height band (m) that is drawn as occupied in the map |
-| `--fuel-owner` | | Also write `worlds/fuel/*.sdf`, which include the models from Gazebo Fuel |
 
 ## Map
 
 `maps/library.pgm` and `maps/library.yaml` have a resolution of 0.05 m/pixel, and their origin matches the world
 frame. Any part that crosses the height band is drawn as occupied, so tables show up as their four legs.
 Movable furniture is in the map at its start pose, so if you rebuild the map, it always matches the world.
-
-## Publishing on Gazebo Fuel
-
-1. Create a private token at https://app.gazebosim.org (Settings → Access tokens).
-2. Upload the models:
-
-   ```bash
-   export FUEL_TOKEN=<token>
-   pixi run upload-fuel --dry-run       # list what would be uploaded
-   pixi run upload-fuel                 # upload to your user; add -o <org> for an organization
-   ```
-
-3. Optionally, write worlds that take every model from Fuel, then upload them from the web app:
-
-   ```bash
-   pixi run generate --fuel-owner <your Fuel user>
-   ```
-
-Before you publish, set `AUTHOR` and `AUTHOR_EMAIL` at the top of `generate_library.py`, and set the maintainer
-in `package.xml`. Then run `pixi run generate` again.
 
 ## License
 
